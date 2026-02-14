@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aadhi Surprise</title>
+<style>
+  body {
+    font-family: 'Arial', sans-serif;
+    background: #FFF0F5;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    text-align: center;
+    padding: 20px;
+  }
+  .page { display: none; max-width: 400px; }
+  .active { display: block; }
+  .button {
+    margin-top: 20px;
+    padding: 10px 25px;
+    background: #FF69B4;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  .button:hover { background: #FF1493; }
+  img { max-width: 100%; border-radius: 12px; margin: 15px 0; }
+</style>
+</head>
+<body>
+
+<!-- Page 1 -->
+<div class="page active" id="page1">
+  <h2>🚨 Hey Aadhi… 🫶</h2>
+  <p>You just unlocked a <strong>tiny corner of my chaos 💌</strong><br>
+  Go slow… every click is made <strong>just for you 😏💖</strong></p>
+  <img src="https://via.placeholder.com/300x200.png?text=Your+Photo+Here" alt="Placeholder Image">
+  <button class="button" onclick="nextPage(2)">👉 Click for more… if you dare 😏</button>
+</div>
+
+<!-- Page 2 -->
+<div class="page" id="page2">
+  <h2>Aadhi… 🫶</h2>
+  <p>I smile at random moments… and it's <strong>always because of you 💌</strong><br>
+  Even quiet thoughts feel brighter when they're about us 💖<br>
+  P.S. I think you secretly love this too 😏</p>
+  <img src="https://via.placeholder.com/300x200.png?text=Dreamy+GIF+Here" alt="Placeholder Image">
+  <button class="button" onclick="nextPage(3)">💖 Next for your Valentine's surprise…</button>
+</div>
+
+<!-- Page 3 -->
+<div class="page" id="page3">
+  <h2>Aadhi… 💌</h2>
+  <p>You turn ordinary days into little pockets of magic ✨<br>
+  Happy Valentine's Day, my favorite human 💖<br>
+  P.S. I might be waiting for you to text me… or maybe just imagining it 😏💞</p>
+  <img src="https://via.placeholder.com/300x200.png?text=Heart+GIF+Here" alt="Placeholder Image">
+  <button class="button" onclick="alert('Go text me now 😏💖')">📱 Text me… I dare you 😏💖</button>
+</div>
+
+<script>
+function nextPage(pageNumber) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.getElementById('page'+pageNumber).classList.add('active');
+}
+</script>
+
+</body>
+</html>
